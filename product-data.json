@@ -1,0 +1,139 @@
+{
+  "page": {
+    "slug": "mock-glutamatergic-neurons-product-page",
+    "seo": {
+      "title": "Mock ioGlutamatergic Neurons | bit.bio take-home exercise",
+      "description": "Responsive product page exercise with quote form and performance graph."
+    }
+  },
+  "product": {
+    "id": "mock-io1001",
+    "catalog_number": "io1001",
+    "name": "ioGlutamatergic Neurons",
+    "subtitle": "Human iPSC-derived glutamatergic neurons",
+    "status": "Available",
+    "cta": {
+      "primary_label": "Request a Quote"
+    }
+  },
+  "key_specs": {
+    "title": "Product specifications",
+    "items": [
+      { "label": "Starting material", "value": "Human iPSC line" },
+      { "label": "Format", "value": "Cryopreserved cells" },
+      { "label": "Vial size", "value": ">1 x 10^6 viable cells" },
+      { "label": "Recommended minimum seeding density", "value": "30,000 cells/cm²" },
+      { "label": "Seeding compatibility", "value": "6, 12, 24, 48, 96 and 384 well plates" },
+      { "label": "Shipping", "value": "Dry ice" },
+      { "label": "User storage", "value": "LN2 or -150°C" },
+      { "label": "Product use", "value": "Research use only" }
+    ]
+  },
+  "applications": {
+    "title": "Applications",
+    "items": [
+      "Drug discovery",
+      "Neurotoxicity studies",
+      "Electrophysiology",
+      "High-throughput screening"
+    ]
+  },
+  "performance_graph": {
+    "title": "Cell count over time",
+    "x_axis_label": "Day",
+    "y_axis_label": "Cell count",
+    "series": [
+      {
+        "id": "control",
+        "label": "Control",
+        "data_key": "control_cell_count"
+      },
+      {
+        "id": "product_condition",
+        "label": "Product condition",
+        "data_key": "real_cell_count"
+      }
+    ],
+    "data": [
+      { "day": 1, "control_cell_count": 90000, "real_cell_count": 92000 },
+      { "day": 3, "control_cell_count": 95000, "real_cell_count": 104000 },
+      { "day": 7, "control_cell_count": 102000, "real_cell_count": 128000 },
+      { "day": 14, "control_cell_count": 111000, "real_cell_count": 171000 }
+    ],
+    "caption": "Illustrative data only."
+  },
+  "quote_form": {
+    "title": "Request a Quote",
+    "description": "Tell us a bit about your project and we will get back to you.",
+    "submit_label": "Submit request",
+    "success_message": "Thank you. Your quote request has been received.",
+    "fields": [
+      {
+        "name": "first_name",
+        "label": "First name",
+        "type": "text",
+        "required": true
+      },
+      {
+        "name": "last_name",
+        "label": "Last name",
+        "type": "text",
+        "required": true
+      },
+      {
+        "name": "email",
+        "label": "Email",
+        "type": "email",
+        "required": true
+      },
+      {
+        "name": "company",
+        "label": "Company or institution",
+        "type": "text",
+        "required": true
+      },
+      {
+        "name": "country",
+        "label": "Country",
+        "type": "select",
+        "required": true,
+        "options": ["United Kingdom", "United States", "Germany", "France", "Japan"]
+      },
+      {
+        "name": "product_interest",
+        "label": "Product of interest",
+        "type": "text",
+        "required": true,
+        "default_value": "ioGlutamatergic Neurons"
+      },
+      {
+        "name": "number_of_vials",
+        "label": "Number of vials needed",
+        "type": "number",
+        "required": true,
+        "min": 1,
+        "max": 20
+      },
+      {
+        "name": "notes",
+        "label": "Notes",
+        "type": "textarea",
+        "required": false
+      },
+      {
+        "name": "marketing_opt_in",
+        "label": "I agree to receiving marketing communications",
+        "type": "checkbox",
+        "required": false
+      }
+    ]
+  },
+  "pricing_banner": {
+    "title": "Scale your study with volume pricing",
+    "tiers": [
+      { "packs": "1–9", "vials": "3–27", "tier": "Standard price" },
+      { "packs": "10–33", "vials": "30–99", "tier": "Automatic 10% discount" },
+      { "packs": "34+", "vials": "100+", "tier": "Contact us for a quote" }
+    ]
+  }
+}
